@@ -4,7 +4,7 @@ import VantEducationPage from "./VantEducationPage.jsx";
 import { EducationToolHub } from "./EducationToolHub.jsx";
 import { StudyAssistantTool, NotesStudyGuideTool, StudyResourceTool } from "./education-tools.jsx";
 import {
-  Home, BookOpen, Sparkles, ClipboardCheck, CalendarDays, ChartNoAxesCombined,
+  Home, BookOpen, Sparkles, ClipboardCheck, CalendarDays, TrendingUp,
   FolderOpen, Settings, Search, Bell, ChevronDown, ChevronLeft, Sun, Moon,
   LogOut, ArrowUpRight, GraduationCap, Layers, FileText, Clock3, Menu, X
 } from "lucide-react";
@@ -45,7 +45,7 @@ function Workspace({theme,isDark,user,selected,seed,setSeed,onBack,onOpen}) {
   return <StudyResourceTool key={selected} mode={selected} initialNotes={selected==="practice"?seed.notes:""} initialTopic={selected==="practice"?seed.topic:""} onBack={onBack} theme={theme} isDark={isDark} user={user}/>;
 }
 const NAV = [
-  {group:"WORKSPACE",items:[["dashboard","Home",Home],["learning","My Learning",BookOpen],["tutor","AI Tutor",Sparkles],["assessments","Assessments",ClipboardCheck],["planner","Study Planner",CalendarDays],["progress","My Progress",ChartNoAxesCombined]]},
+  {group:"WORKSPACE",items:[["dashboard","Home",Home],["learning","My Learning",BookOpen],["tutor","AI Tutor",Sparkles],["assessments","Assessments",ClipboardCheck],["planner","Study Planner",CalendarDays],["progress","My Progress",TrendingUp]]},
   {group:"YOUR SPACE",items:[["library","Education Library",FolderOpen],["tools","Learning Tools",Layers]]}
 ];
 function Dashboard({theme,user,onNavigate,onOpenTool}) {
@@ -56,7 +56,7 @@ function Dashboard({theme,user,onNavigate,onOpenTool}) {
     {title:"Study materials",desc:"Turn your notes into clear summaries and study guides.",icon:BookOpen,tint:"#E7F4EE",color:"#27866B",action:()=>onOpenTool("notes"),tag:"LEARN WITH CLARITY"},
     {title:"Practice & recall",desc:"Strengthen understanding with flashcards and quizzes.",icon:Layers,tint:"#FFF0E4",color:"#C47738",action:()=>onOpenTool("practice"),tag:"BUILD CONFIDENCE"}
   ];
-  const quick=[["My Learning","Organize subjects and materials",BookOpen,"learning"],["Study Planner","Keep deadlines and sessions in view",CalendarDays,"planner"],["My Progress","Review your learning journey",ChartNoAxesCombined,"progress"]];
+  const quick=[["My Learning","Organize subjects and materials",BookOpen,"learning"],["Study Planner","Keep deadlines and sessions in view",CalendarDays,"planner"],["My Progress","Review your learning journey",TrendingUp,"progress"]];
   return <div className="ve-mainpad ve-scroll" style={{padding:"34px clamp(22px,4vw,54px)",maxWidth:1440,margin:"0 auto",color:theme.text}}>
     <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start",gap:20,flexWrap:"wrap",marginBottom:28}}>
       <div><div style={{fontSize:11,fontWeight:800,letterSpacing:1.5,color:"#7845E8",marginBottom:9}}>YOUR LEARNING WORKSPACE</div><h1 style={{fontFamily:"'Plus Jakarta Sans',sans-serif",fontSize:"clamp(27px,3vw,36px)",letterSpacing:-1.3,margin:"0 0 8px",fontWeight:750}}>Good to see you, {name} <span>✦</span></h1><p style={{color:theme.textMuted,fontSize:14,margin:0,lineHeight:1.65}}>What would you like to make progress on today?</p></div>
