@@ -117,10 +117,78 @@ function Shell({user,dark,setDark}) {
     </main>
   </div>;
 }
+
+function PublicLanding({onEnter}) {
+  const features=[
+    {icon:Sparkles,title:"Your AI learning companion",desc:"Explore difficult concepts, ask questions, and work through explanations step by step.",tone:"#EEE7FF",color:"#7845E8"},
+    {icon:BookOpen,title:"A workspace for learning",desc:"Keep subjects, notes, study materials, and useful resources organized in one place.",tone:"#E7F4EE",color:"#27866B"},
+    {icon:ClipboardCheck,title:"Practice with purpose",desc:"Build confidence with study guides, flashcards, and practice activities.",tone:"#FFF0E4",color:"#C47738"},
+    {icon:TrendingUp,title:"Make progress visible",desc:"Build consistent study habits and keep your learning goals in view.",tone:"#E8F0FF",color:"#4775C5"}
+  ];
+  return <div style={{minHeight:"100vh",background:"#FBFAFE",color:"#252139",fontFamily:"Inter,sans-serif"}}>
+    <style>{CSS}</style>
+    <header style={{height:76,display:"flex",alignItems:"center",justifyContent:"space-between",gap:18,padding:"0 clamp(20px,6vw,88px)",background:"rgba(255,255,255,.9)",borderBottom:"1px solid #EEEAF4",position:"sticky",top:0,zIndex:10,backdropFilter:"blur(14px)"}}>
+      <a href="/" aria-label="VANT Education home" style={{display:"flex",alignItems:"center",gap:10,textDecoration:"none",color:"#252139"}}>
+        <span style={{width:38,height:38,borderRadius:13,display:"grid",placeItems:"center",background:"#7845E8",color:"#fff",fontFamily:"'Plus Jakarta Sans',sans-serif",fontWeight:850,fontSize:20}}>V</span>
+        <span><strong style={{display:"block",fontSize:14,letterSpacing:.4}}>VANT</strong><small style={{display:"block",fontSize:9,letterSpacing:1.4,fontWeight:800,color:"#786A91"}}>EDUCATION</small></span>
+      </a>
+      <nav style={{display:"flex",alignItems:"center",gap:26,fontSize:12.5,fontWeight:650}}>
+        <a className="ve-top-search" href="#features" style={{color:"#686176",textDecoration:"none"}}>Explore</a>
+        <a className="ve-top-search" href="#how-it-works" style={{color:"#686176",textDecoration:"none"}}>How it works</a>
+        <button onClick={onEnter} style={{border:"1px solid #E6DDF4",background:"#fff",color:"#5D3A9B",borderRadius:11,padding:"10px 15px",fontWeight:750,cursor:"pointer"}}>Sign in</button>
+        <button onClick={onEnter} style={{border:0,background:"#7845E8",color:"#fff",borderRadius:11,padding:"11px 16px",fontWeight:750,cursor:"pointer"}}>Get started <ArrowUpRight size={14} style={{verticalAlign:"middle",marginLeft:4}}/></button>
+      </nav>
+    </header>
+    <main>
+      <section style={{position:"relative",overflow:"hidden",padding:"clamp(64px,9vw,112px) clamp(22px,8vw,120px) 76px",background:"radial-gradient(ellipse at 82% 18%,rgba(192,169,244,.34),transparent 32%),linear-gradient(135deg,#FBFAFE 0%,#F3EDFF 58%,#F9F7FD 100%)"}}>
+        <div style={{maxWidth:1120,margin:"0 auto",display:"grid",gridTemplateColumns:"minmax(0,1.1fr) minmax(280px,.9fr)",gap:54,alignItems:"center"}}>
+          <div>
+            <div style={{display:"inline-flex",alignItems:"center",gap:8,padding:"7px 11px",border:"1px solid #E4D9F6",borderRadius:99,background:"rgba(255,255,255,.75)",color:"#7047B4",fontSize:10,fontWeight:850,letterSpacing:1.15,marginBottom:22}}><Sparkles size={13}/> A MORE PERSONAL WAY TO LEARN</div>
+            <h1 style={{fontFamily:"'Plus Jakarta Sans',sans-serif",fontSize:"clamp(40px,5.7vw,68px)",lineHeight:1.06,letterSpacing:-2.8,margin:"0 0 22px",fontWeight:800}}>Make learning <span style={{color:"#7845E8"}}>make sense.</span></h1>
+            <p style={{fontSize:16,lineHeight:1.8,color:"#716B80",maxWidth:560,margin:"0 0 28px"}}>Meet a learning space that brings your AI tutor, study materials, and practice tools together—so you can understand more and move forward with confidence.</p>
+            <div style={{display:"flex",gap:12,flexWrap:"wrap",alignItems:"center"}}>
+              <button onClick={onEnter} style={{display:"inline-flex",alignItems:"center",gap:9,border:0,borderRadius:12,padding:"14px 19px",background:"#7845E8",color:"#fff",fontWeight:800,fontSize:13,cursor:"pointer",boxShadow:"0 10px 24px rgba(120,69,232,.2)"}}>Explore your learning space <ArrowUpRight size={16}/></button>
+              <a href="#features" style={{fontSize:13,fontWeight:750,color:"#65469A",textDecoration:"none",padding:"13px 4px"}}>Discover what you can do ↓</a>
+            </div>
+            <div style={{display:"flex",alignItems:"center",gap:9,marginTop:28,color:"#8B8498",fontSize:11}}><GraduationCap size={16} color="#8A6AC2"/> Designed with university students in mind</div>
+          </div>
+          <div style={{position:"relative",minHeight:350,display:"grid",placeItems:"center"}}>
+            <div style={{position:"absolute",width:"min(100%,420px)",aspectRatio:"1",borderRadius:"50%",background:"linear-gradient(145deg,#E9DFFF,#F9F6FF)",border:"1px solid #E6DDF4"}}/>
+            <div style={{position:"relative",width:"min(100%,390px)",background:"#fff",border:"1px solid #E9E3F2",borderRadius:22,padding:19,boxShadow:"0 28px 70px rgba(62,39,103,.13)",transform:"rotate(1.5deg)"}}>
+              <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:18}}><div style={{fontSize:12,fontWeight:850}}>Your learning space</div><div style={{width:27,height:27,borderRadius:9,background:"#EEE7FF",display:"grid",placeItems:"center",color:"#7845E8"}}><Sparkles size={14}/></div></div>
+              <div style={{borderRadius:15,padding:17,background:"linear-gradient(120deg,#39205F,#815BC1)",color:"#fff",marginBottom:14}}><div style={{fontSize:9,letterSpacing:1.2,fontWeight:800,opacity:.75,marginBottom:8}}>AI LEARNING COMPANION</div><div style={{fontFamily:"'Plus Jakarta Sans',sans-serif",fontSize:20,fontWeight:800,lineHeight:1.25,marginBottom:7}}>Curiosity starts here.</div><div style={{fontSize:10.5,lineHeight:1.6,opacity:.82}}>Ask a question. Explore an idea. Understand it step by step.</div></div>
+              <div style={{fontSize:11,fontWeight:800,marginBottom:10}}>Your learning toolkit</div>
+              <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:9}}>
+                {[[BookOpen,"Study guides","#EEE7FF","#7845E8"],[Layers,"Flashcards","#E7F4EE","#27866B"],[ClipboardCheck,"Practice","#FFF0E4","#C47738"],[CalendarDays,"Study planner","#E8F0FF","#4775C5"]].map(([Icon,label,bg,color])=><div key={label} style={{display:"flex",alignItems:"center",gap:8,padding:11,borderRadius:12,background:"#FBFAFD",border:"1px solid #F0EDF5"}}><span style={{width:28,height:28,borderRadius:9,background:bg,color,display:"grid",placeItems:"center"}}><Icon size={14}/></span><span style={{fontSize:10.5,fontWeight:750}}>{label}</span></div>)}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="features" style={{padding:"82px clamp(22px,8vw,120px)",background:"#fff"}}>
+        <div style={{maxWidth:1120,margin:"0 auto"}}>
+          <div style={{maxWidth:610,marginBottom:34}}><div style={{fontSize:10,fontWeight:850,letterSpacing:1.5,color:"#7845E8",marginBottom:12}}>ONE SPACE, MANY WAYS TO LEARN</div><h2 style={{fontFamily:"'Plus Jakarta Sans',sans-serif",fontSize:"clamp(28px,4vw,42px)",letterSpacing:-1.5,lineHeight:1.15,margin:"0 0 13px"}}>Everything you need to keep learning moving.</h2><p style={{color:"#777187",fontSize:14,lineHeight:1.8,margin:0}}>Bring your study routine together with tools designed to support understanding, practice, and progress.</p></div>
+          <div className="ve-feature-grid" style={{display:"grid",gridTemplateColumns:"repeat(4,minmax(0,1fr))",gap:14}}>
+            {features.map(f=><article key={f.title} className="ve-card" style={{border:"1px solid #ECE8F2",borderRadius:18,padding:19,background:"#fff",minHeight:220}}><div style={{width:44,height:44,borderRadius:14,display:"grid",placeItems:"center",background:f.tone,color:f.color,marginBottom:22}}><f.icon size={21}/></div><h3 style={{fontSize:15,fontWeight:800,letterSpacing:-.3,margin:"0 0 9px"}}>{f.title}</h3><p style={{fontSize:12.5,lineHeight:1.7,color:"#777187",margin:0}}>{f.desc}</p></article>)}
+          </div>
+        </div>
+      </section>
+      <section id="how-it-works" style={{padding:"76px clamp(22px,8vw,120px)",background:"#F7F4FC"}}>
+        <div style={{maxWidth:1120,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1fr",gap:50,alignItems:"center"}}>
+          <div><div style={{fontSize:10,fontWeight:850,letterSpacing:1.5,color:"#7845E8",marginBottom:12}}>BUILT AROUND YOUR LEARNING</div><h2 style={{fontFamily:"'Plus Jakarta Sans',sans-serif",fontSize:"clamp(28px,4vw,40px)",letterSpacing:-1.4,lineHeight:1.15,margin:"0 0 14px"}}>Understand first. Build confidence as you go.</h2><p style={{fontSize:14,lineHeight:1.8,color:"#777187",margin:0}}>VANT Education brings guidance and practical study tools into one approachable workspace. Use the tools that fit the way you learn, at your own pace.</p></div>
+          <div style={{display:"grid",gap:12}}>{[["01","Ask and explore","Get help breaking down a topic or question."],["02","Organize your learning","Keep notes and study resources together."],["03","Practice and reflect","Use study activities to strengthen your understanding."]].map(([n,t,d])=><div key={n} style={{display:"flex",gap:15,alignItems:"flex-start",padding:17,border:"1px solid #EAE4F2",borderRadius:15,background:"#fff"}}><div style={{fontSize:12,fontWeight:850,color:"#7845E8",paddingTop:2}}>{n}</div><div><div style={{fontSize:13,fontWeight:800,marginBottom:4}}>{t}</div><div style={{fontSize:12,color:"#777187",lineHeight:1.6}}>{d}</div></div></div>)}</div>
+        </div>
+      </section>
+      <section style={{padding:"76px 22px",background:"linear-gradient(115deg,#39205F,#7651B8)",color:"#fff",textAlign:"center"}}><div style={{maxWidth:660,margin:"0 auto"}}><div style={{fontSize:10,fontWeight:850,letterSpacing:1.5,opacity:.75,marginBottom:13}}>YOUR NEXT STEP STARTS HERE</div><h2 style={{fontFamily:"'Plus Jakarta Sans',sans-serif",fontSize:"clamp(29px,4vw,42px)",lineHeight:1.15,letterSpacing:-1.2,margin:"0 0 14px"}}>Make space for better learning.</h2><p style={{fontSize:13.5,lineHeight:1.7,color:"rgba(255,255,255,.8)",margin:"0 0 23px"}}>Explore a more organized, supported way to study with VANT Education.</p><button onClick={onEnter} style={{border:0,borderRadius:12,padding:"13px 19px",background:"#fff",color:"#4B2C7D",fontWeight:850,fontSize:13,cursor:"pointer"}}>Get started <ArrowUpRight size={15} style={{verticalAlign:"middle",marginLeft:5}}/></button></div></section>
+    </main>
+    <footer style={{padding:"25px clamp(22px,8vw,120px)",display:"flex",justifyContent:"space-between",gap:14,flexWrap:"wrap",background:"#fff",borderTop:"1px solid #EEEAF4",color:"#817A90",fontSize:11}}><span><strong style={{color:"#34234E"}}>VANT EDUCATION</strong> · Learn. Understand. Grow.</span><span>© {new Date().getFullYear()} VANT Technologies</span></footer>
+    <style>{`@media(max-width:850px){.ve-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:680px){.ve-feature-grid{grid-template-columns:1fr!important}header nav{gap:9px!important}header{padding:0 16px!important}}`}</style>
+  </div>;
+}
 export default function App(){
   const[session,setSession]=useState(null),[ready,setReady]=useState(false),[bootError,setBootError]=useState(""),[dark,setDark]=useState(false),theme=dark?D:L;
   useEffect(()=>{let active=true;const boot=async()=>{try{if(INTERNAL_QA_BYPASS){const{data,error}=await supabase.auth.signInAnonymously();if(error)throw error;if(active)setSession(data.session||null);}else{const{data,error}=await supabase.auth.getSession();if(error)throw error;if(active)setSession(data.session||null);}}catch(err){if(active)setBootError(err?.message||"Could not start the application.");}finally{if(active)setReady(true);}};boot();const{data:{subscription}}=supabase.auth.onAuthStateChange((_e,s)=>{if(active){setSession(s);setReady(true);}});return()=>{active=false;subscription.unsubscribe();};},[]);
   if(!ready)return <div style={{height:"100vh",display:"grid",placeItems:"center",background:theme.bg,color:theme.text,fontFamily:"Inter,sans-serif"}}><style>{CSS}</style>Opening VANT Education…</div>;
   if(bootError)return <main style={{minHeight:"100vh",display:"grid",placeItems:"center",padding:24,background:theme.bg,color:theme.text}}><section style={{maxWidth:480,padding:28,border:"1px solid "+theme.border,borderRadius:18,background:theme.surfaceCard}}><h2>VANT Education couldn't start</h2><p style={{color:theme.textMuted,fontSize:13,lineHeight:1.6}}>{bootError}</p></section></main>;
-  return <><style>{CSS}</style>{session?.user?<Shell user={{...session.user,id:session.user.id,isGuest:session.user.is_anonymous===true}} dark={dark} setDark={setDark}/>:<Auth theme={theme}/>}</>;
+  const isLoginRoute=window.location.pathname==="/login";const enter=()=>{window.history.pushState({},"","/login");window.dispatchEvent(new PopStateEvent("popstate"));};return <><style>{CSS}</style>{session?.user?<Shell user={{...session.user,id:session.user.id,isGuest:session.user.is_anonymous===true}} dark={dark} setDark={setDark}/>:isLoginRoute?<Auth theme={theme}/>:<PublicLanding onEnter={enter}/>}</>;
 }
