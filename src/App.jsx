@@ -105,6 +105,7 @@ function Shell({user,dark,setDark}) {
         <button aria-label="Open navigation" onClick={()=>setMobileOpen(true)} style={{display:"none",border:0,background:"transparent",color:theme.text}} className="ve-mobile-menu"><Menu size={20}/></button>
         <div style={{fontSize:13,fontWeight:750,flex:1}}>{pageTitle}</div>
         <div className="ve-top-search" style={{display:"flex",alignItems:"center",gap:8,padding:"9px 12px",width:230,border:"1px solid "+theme.border,borderRadius:10,color:theme.textFaint,fontSize:11.5}}><Search size={14}/> Search anything...</div>
+        {user.is_anonymous&&<button onClick={()=>window.location.href="/signup"} style={{border:0,borderRadius:10,padding:"9px 13px",background:"#7845E8",color:"#fff",fontWeight:750,fontSize:11.5,cursor:"pointer"}}>Create free account</button>}
         <button aria-label="Notifications" style={{width:36,height:36,border:"1px solid "+theme.border,borderRadius:11,background:theme.surfaceCard,color:theme.textMuted,display:"grid",placeItems:"center"}}><Bell size={16}/></button>
         <div style={{width:32,height:32,borderRadius:99,background:"#EEE7FF",color:"#6840B5",display:"grid",placeItems:"center",fontSize:12,fontWeight:800}}>{(user.email||"S").slice(0,1).toUpperCase()}</div>
       </header>
