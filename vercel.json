@@ -1,1 +1,1 @@
-{"functions":{"api/vant.js":{"maxDuration":60}}}
+{"functions":{"api/vant.js":{"maxDuration":60}},"rewrites":[{"source":"/(.*)","destination":"/index.html"}]}
